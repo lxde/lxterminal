@@ -50,3 +50,25 @@ Note that if you get the message `E: You must put some 'source' URIs in your
 sources.list`, it means you need to add `deb-src` URI into
 `/etc/apt/sources.list` to find the build dependencies.  Try duplicating the
 URI of the main repository and replace `deb` with `deb-src`.
+
+### Building on openSUSE from git
+
+You may try:
+
+```
+# Install tools and build dependencies
+sudo zypper install git libxslt-tools libxml2-tools docbook_4 docbook-xsl-stylesheets
+sudo zypper install autoconf automake intltool gcc make pkg-config glib2-devel gtk3-devel vte-devel libX11-devel pcre2-devel
+
+# Get the source code from git
+git clone https://github.com/lxde/lxterminal.git
+cd lxterminal
+
+# Build and install
+./autogen.sh
+./configure --enable-gtk3 --enable-man
+make
+sudo make install
+```
+
+openSUSE only packages VTE 2.91, so `--enable-gtk3` is required.
