@@ -367,7 +367,7 @@ msgstr "Fråga inte innan ett fönster med flera flikar stängs"
 
 #: ../data/lxterminal-preferences.glade.h:49
 msgid "Tab width"
-msgstr "Tabbbredd"
+msgstr "Bredd på flikar"
 
 #: ../data/lxterminal-preferences.glade.h:50
 msgid "Advanced"
