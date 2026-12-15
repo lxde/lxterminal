@@ -49,7 +49,7 @@ msgstr "S_täng flik"
 
 #: ../src/lxterminal.c:137
 msgid "Close _Window"
-msgstr "Stäng _Fönster"
+msgstr "Stäng _fönster"
 
 #: ../src/lxterminal.c:138 ../src/lxterminal.c:165
 msgid "Cop_y"
@@ -61,7 +61,7 @@ msgstr "Klistra _in"
 
 #: ../src/lxterminal.c:140
 msgid "Clear scr_ollback"
-msgstr "Töm skärmhist_orik"
+msgstr "Töm skärmhist_oriken"
 
 #: ../src/lxterminal.c:142
 msgid "Zoom _In"
@@ -112,14 +112,13 @@ msgid "New _Tab"
 msgstr "Ny _flik"
 
 #: ../src/lxterminal.c:163
-#, fuzzy
 #| msgid "Copy _URL"
 msgid "Open _URL"
-msgstr "Kopiera _URL"
+msgstr "Öppna _webbadress"
 
 #: ../src/lxterminal.c:164
 msgid "Copy _URL"
-msgstr "Kopiera _URL"
+msgstr "Kopiera _webbadress"
 
 #: ../src/lxterminal.c:167
 msgid "Cl_ear scrollback"
@@ -162,7 +161,7 @@ msgstr "Terminalemulator för LXDE-projektet"
 
 #: ../src/lxterminal.c:816
 msgid "LXTerminal Terminal Emulator"
-msgstr ""
+msgstr "Terminalemulatorn LXTerminal"
 
 #: ../src/lxterminal.c:850
 #, c-format
@@ -208,11 +207,11 @@ msgstr "Förgrund"
 
 #: ../data/lxterminal-preferences.glade.h:9
 msgid "Allow bold font"
-msgstr "Tillåt fetstilt"
+msgstr "Tillåt fetstil"
 
 #: ../data/lxterminal-preferences.glade.h:10
 msgid "Bold is bright"
-msgstr ""
+msgstr "Fetstil visas med ljusare färger"
 
 #: ../data/lxterminal-preferences.glade.h:11
 msgid "Cursor blink"
@@ -232,13 +231,12 @@ msgstr "Understrykning"
 
 #: ../data/lxterminal-preferences.glade.h:15
 msgid "Audible bell"
-msgstr "Terminalljud"
+msgstr "Ljudsignal"
 
 #: ../data/lxterminal-preferences.glade.h:16
-#, fuzzy
 #| msgid "Audible bell"
 msgid "Visual bell"
-msgstr "Terminalljud"
+msgstr "Visuell signal"
 
 #: ../data/lxterminal-preferences.glade.h:17
 msgid "Black"
@@ -250,7 +248,7 @@ msgstr "Röd"
 
 #: ../data/lxterminal-preferences.glade.h:19
 msgid "Green"
-msgstr "Grekisk"
+msgstr "Grön"
 
 #: ../data/lxterminal-preferences.glade.h:20
 msgid "Brown"
@@ -322,7 +320,7 @@ msgstr "Panelposition för flikfält"
 
 #: ../data/lxterminal-preferences.glade.h:37
 msgid "Scrollback lines"
-msgstr "Rader i rullningslist"
+msgstr "Antal rader i rullningshistoriken"
 
 #: ../data/lxterminal-preferences.glade.h:38
 msgid "Hide scroll bar"
@@ -354,7 +352,7 @@ msgstr "Visning"
 
 #: ../data/lxterminal-preferences.glade.h:45
 msgid "Select-by-word characters"
-msgstr "Tecken för välj-efter-ord"
+msgstr "Tecken för ordmarkering"
 
 #: ../data/lxterminal-preferences.glade.h:46
 msgid "Disable menu shortcut key (F10 by default)"
@@ -362,15 +360,15 @@ msgstr "Avaktivera tangentbordskomando för meny (F10 som standard)"
 
 #: ../data/lxterminal-preferences.glade.h:47
 msgid "Disable using Alt-n for tabs and menu"
-msgstr "Avaktivera användningen av Alt-n förflikar och meny"
+msgstr "Inaktivera Alt-n för flikar och menyer"
 
 #: ../data/lxterminal-preferences.glade.h:48
 msgid "Disable confirmation before closing a window with multiple tabs"
-msgstr "Varna inte när ett fönster med flera flikar är öppna"
+msgstr "Fråga inte innan ett fönster med flera flikar stängs"
 
 #: ../data/lxterminal-preferences.glade.h:49
 msgid "Tab width"
-msgstr ""
+msgstr "Flikbredd"
 
 #: ../data/lxterminal-preferences.glade.h:50
 msgid "Advanced"
