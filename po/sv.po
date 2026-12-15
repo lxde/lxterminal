@@ -61,7 +61,7 @@ msgstr "Klistra _in"
 
 #: ../src/lxterminal.c:140
 msgid "Clear scr_ollback"
-msgstr "Töm skärmhist_oriken"
+msgstr "Töm skärmhistor_iken"
 
 #: ../src/lxterminal.c:142
 msgid "Zoom _In"
@@ -122,7 +122,7 @@ msgstr "Kopiera _webbadress"
 
 #: ../src/lxterminal.c:167
 msgid "Cl_ear scrollback"
-msgstr "Töm _skärmhistorik"
+msgstr "Töm _skärmhistoriken"
 
 #: ../src/lxterminal.c:603 ../data/lxterminal-preferences.glade.h:57
 msgid "Name Tab"
